@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "OrderId": 1,
+    "address": "Jl. Anggrek No. 12",
+    "city": "Jakarta",
+    "postalCode": 10270,
+    "status": true
+  },
+  {
+    "id": 2,
+    "OrderId": 2,
+    "address": "Jl. Sukajadi No. 5",
+    "city": "Bandung",
+    "postalCode": 40115,
+    "status": true
+  },
+  {
+    "id": 3,
+    "OrderId": 3,
+    "address": "Jl. Kenjeran No. 88",
+    "city": "Surabaya",
+    "postalCode": 60241,
+    "status": false
+  }
+]

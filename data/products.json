@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "productName": "Ferrari F50 (1995)",
+    "description": "Naturally-aspirated 4.7L V12 (~513 hp), 6-speed manual, 0-100 km/h ≈ 3.8s. Produksi ±349 unit (1995–1997).",
+    "price": 4500000,
+    "stock": 1,
+    "CategoryId": 1,
+    "imageUrl": "https://www.ultimatecarpage.com/images/cars/16867/Ferrari-F50-1.jpg"
+  },
+  {
+    "id": 2,
+    "productName": "Porsche 911 Targa 4S (992)",
+    "description": "3.0L twin-turbo flat-6 (~443 hp), PDK/awd Targa roof ikon. 0-100 km/h ≈ 3.6s.",
+    "price": 150000,
+    "stock": 1,
+    "CategoryId": 1,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/2021_Porsche_911_Targa_4S_PDK_3.0_Front.jpg/1920px-2021_Porsche_911_Targa_4S_PDK_3.0_Front.jpg"
+  },
+  {
+    "id": 3,
+    "productName": "Porsche 911 (964) 1990",
+    "description": "3.6L NA flat-6 Carrera2 (~247 hp), manual, era 1990-1994.",
+    "price": 120000,
+    "stock": 1,
+    "CategoryId": 1,
+    "imageUrl": "https://www.beverlyhillscarclub.com/galleria_images/1990-Porsche-911-Coupe-Black-For-Sale-15437/large/1990-Porsche-911-Coupe-Black-For-Sale-00001.jpg"
+  },
+  {
+    "id": 4,
+    "productName": "Rolls-Royce Phantom (VIII)",
+    "description": "6.75L twin-turbo V12 (~563 hp), sedan ultra-mewah; kabin paling senyap di kelasnya.",
+    "price": 460000,
+    "stock": 1,
+    "CategoryId": 1,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/2019_Rolls-Royce_Phantom_VIII_Automatic_6.75_Front.jpg/1920px-2019_Rolls-Royce_Phantom_VIII_Automatic_6.75_Front.jpg"
+  },
+  {
+    "id": 5,
+    "productName": "Mercedes-AMG G63 Brabus 800",
+    "description": "Brabus tune 4.0L twin-turbo V8 (~800 hp), luxury off-roader berbasis G-Class.",
+    "price": 450000,
+    "stock": 1,
+    "CategoryId": 2,
+    "imageUrl": "https://octane.rent/wp-content/uploads/2021/09/mercedes-g63-amg-black-brabus-800-1.jpg"
+  },
+  {
+    "id": 6,
+    "productName": "Audi RS6 Avant Performance (2024)",
+    "description": "4.0L twin-turbo V8 (~621 hp), wagon super; quattro, 0-100 km/h ≈ 3.4s.",
+    "price": 125000,
+    "stock": 1,
+    "CategoryId": 1,
+    "imageUrl": "https://cdn.renderhub.com/squir/audi-rs6-avant-2024/audi-rs6-avant-2024-20.jpg"
+  },
+  {
+    "id": 7,
+    "productName": "BMW M3 CSL (E46, 2003)",
+    "description": "3.2L NA inline-6 (~360 hp), bobot ringan; produksi terbatas (±1.383 unit).",
+    "price": 200000,
+    "stock": 1,
+    "CategoryId": 1,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/BMW_M3_CSL_%28E46%29_1X7A8429.jpg/1920px-BMW_M3_CSL_%28E46%29_1X7A8429.jpg"
+  },
+  {
+    "id": 8,
+    "productName": "McLaren Senna (2018)",
+    "description": "4.0L twin-turbo V8 (~789 hp), track-focused hypercar; downforce ekstrem.",
+    "price": 1000000,
+    "stock": 1,
+    "CategoryId": 1,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/McLaren_Senna_prototype.jpg/1920px-McLaren_Senna_prototype.jpg"
+  },
+  {
+    "id": 9,
+    "productName": "Ford Mustang \"Eleanor\" (1967)",
+    "description": "Replika Shelby GT500 kustom; V8 besar (≈7.0L), 400+ hp, ikon film Gone in 60 Seconds.",
+    "price": 250000,
+    "stock": 1,
+    "CategoryId": 1,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Shelby_GT500E_%28Eleanor%29.jpg/1920px-Shelby_GT500E_%28Eleanor%29.jpg"
+  }
+]
