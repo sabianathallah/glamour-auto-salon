@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Sedan",
+    "description": "Mobil sedan 4 pintu"
+  },
+  {
+    "id": 2,
+    "name": "SUV",
+    "description": "Sport Utility Vehicle"
+  },
+  {
+    "id": 3,
+    "name": "Hatchback",
+    "description": "Kompak 5 pintu"
+  },
+  {
+    "id": 4,
+    "name": "Pickup",
+    "description": "Bak terbuka untuk angkut barang"
+  },
+  {
+    "id": 5,
+    "name": "MPV",
+    "description": "Multi-purpose vehicle"
+  },
+  {
+    "id": 6,
+    "name": "Electric",
+    "description": "Mobil listrik murni (EV)"
+  }
+]
